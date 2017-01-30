@@ -1,7 +1,7 @@
 
 There are several misconceptions about life insurance. It is a popular notion that older or married individuals with kids should invest in one, or that the insurance only offers post-death benefit. Here we debunk some of the biggest life insurance myths… 
 
-Life insurance policy is critical to any financial planning. Yet it is never prioritized and is often considered complicated to decode.[Business Standard](http://www.business-standard.com) don’t even bother to insure the homemaker as they don’t have financial earnings. But it is always a good idea to invest in life insurance, more so sooner than later. Especially, since not having one when you need it can be devastating. 
+Life insurance policy is critical to any financial planning. Yet it is never prioritized and is often considered complicated to decode.[Business Standard](http://www.business-standard.com/content/specials/top-5-biggest-life-insurance-myths-117010500285_1.html) don’t even bother to insure the homemaker as they don’t have financial earnings. But it is always a good idea to invest in life insurance, more so sooner than later. Especially, since not having one when you need it can be devastating. 
 
 While there are quite a few common myths about life insurance, here is a list of the five biggest ones. 
 
